@@ -79,5 +79,4 @@ Use the **`⚡ Demo Switcher`** button located on the top sticky system bar to i
 
 ---
 
-## 📜 License
-Developed with ❤️ for resilient disaster management and life safety.
+.
